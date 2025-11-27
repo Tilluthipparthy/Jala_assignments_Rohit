@@ -1,0 +1,65 @@
+/* Table layout fixed and auto */
+table.fixed {
+    table-layout: fixed;
+    border: 2px solid black;
+    width: 300px;
+}
+
+table.auto {
+    table-layout: auto;
+    border: 2px solid black;
+    width: 300px;
+}
+
+/* List styles */
+ul.circle-list {
+    list-style-type: circle;
+}
+
+ul.square-list {
+    list-style-type: square;
+}
+
+ul.disc-list {
+    list-style-type: disc;
+}
+
+ul.none-list {
+    list-style-type: none;
+}
+
+/* Grid example */
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+.grid-item {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Hero image */
+.hero {
+    width: 100%;
+    height: 300px;
+    background-image: url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Viewport & media query */
+.responsive {
+    width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 600px){
+    .grid-container {
+        grid-template-columns: auto;
+    }
+}

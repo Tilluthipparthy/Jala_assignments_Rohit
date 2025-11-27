@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Elements and HTML5 Inputs</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="script.js"></script>
+    <style>
+        input, select, textarea {
+            margin: 5px;
+        }
+        iframe {
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+        }
+        marquee {
+            color: blue;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Form Elements</h2>
+
+<form onsubmit="return validateForm()">
+    Text: <input type="text" id="name" required><br>
+    Password: <input type="password"><br>
+    Submit: <input type="submit" value="Submit"><br>
+    Reset: <input type="reset"><br>
+    Radio: <input type="radio" name="gender" value="male">Male
+    <input type="radio" name="gender" value="female">Female<br>
+    Checkbox: <input type="checkbox" value="agree">Agree<br>
+    Button: <input type="button" value="Click Me" onclick="alert('Button clicked')"><br><br>
+
+    <!-- HTML5 Input Types -->
+    Number: <input type="number" min="1" max="10" value="5"><br>
+    Range: <input type="range" min="0" max="100" value="50"><br>
+    Color: <input type="color"><br>
+    Date: <input type="date"><br>
+    File: <input type="file"><br>
+    Time: <input type="time"><br>
+    Month: <input type="month"><br>
+    Week: <input type="week"><br>
+    Email: <input type="email" required><br><br>
+
+    <!-- Target attribute -->
+    <a href="https://www.example.com" target="_blank">Open in new tab</a><br>
+    <a href="https://www.example.com" target="_self">Open in same tab</a><br><br>
+
+    <!-- Iframe -->
+    <iframe src="https://www.example.com"></iframe><br><br>
+
+    <!-- Marquee -->
+    <marquee>Welcome to Bright IT Career</marquee><br><br>
+</form>
+
+<h2>Array Sort Example</h2>
+<button onclick="sortFruits()">Sort Fruits Descending</button><br><br>
+
+<h2>Counter Example</h2>
+<button onclick="increment()">Count</button>
+<span id="counter">0</span>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* Page background with image and color */
+body {
+    background-color: lightblue;
+    background-image: url('images/background.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* Different border styles */
+.border-example {
+    border-top: 3px solid red;
+    border-right: 4px dashed green;
+    border-bottom: 5px dotted blue;
+    border-left: 2px double black;
+}
+
+/* Height and width examples */
+.height-width-pixels {
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+}
+
+.height-width-percent {
+    width: 50%;
+    height: 30%;
+    background-color: lightgreen;
+}
+
+/* Font styles */
+.font-example {
+    font-family: Arial;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    color: purple;
+    text-align: center;
+}
+
+/* Table hover color */
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+table:hover {
+    background-color: yellow;
+}
+
+/* Visibility and display */
+.visibility-example {
+    visibility: hidden;
+}
+
+.display-none {
+    display: none;
+}
+
+.display-inline {
+    display: inline;
+}
+
+.display-block {
+    display: block;
+}
+
+.display-contents {
+    display: contents;
+}
+
+.display-list {
+    display: list-item;
+}
+
+/* Smooth scroll for links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Padding and margin examples */
+.padding-example {
+    padding: 20px;
+    background-color: lightgray;
+}
+
+.margin-example {
+    margin: 20px;
+    background-color: white;
+}
+
+/* Multiple background images */
+.multibg {
+    background-image: url('images/bg1.jpg'), url('images/bg2.jpg');
+    background-position: left top, right bottom;
+    background-size: 100px 100px, 150px 150px;
+    background-repeat: no-repeat, no-repeat;
+}
